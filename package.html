@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#105CF5">
 <link rel="icon" href="assets/aurea-mark.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -42,7 +43,7 @@
 .prep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media(max-width:1080px){.pd{grid-template-columns:minmax(0,1fr)}.buy{position:static}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.inc{grid-template-columns:minmax(0,1fr)}.tabs{flex-direction:row;overflow-x:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line)}.tabs button{flex:none;border-bottom:0;border-right:1px solid var(--line)}.tabs button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--blue)}.pane ul{columns:1}.prep{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fact{padding:10px;gap:10px}.fact .ic{width:36px;height:36px;border-radius:10px}.fact b{font-size:14px}.buy{padding:18px}.buy .pp strong{font-size:30px}.pane{padding:16px}}
 </style>
 <div class="wrap">
   <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="packages.html">Health packages</a><span>›</span><span id="cr"></span></div>
@@ -114,7 +115,9 @@ const draw=()=>{
  $('#facts').innerHTML=F.map(([i,s,b])=>`<div class="fact"><span class="ic">${ic(i)}</span><div><small>${s}</small><b>${esc(b)}</b></div></div>`).join('');
  $('#pp').textContent=inr(x.p);$('#pm').textContent=inr(x.m);$('#po').textContent=off(x)+'% off';
  $('#sv').innerHTML=`You save <b>${inr(x.m-x.p)}</b> on this package`;
- $('#addw').innerHTML=addBtn('p:'+x.id).replace('btn sm','btn').replace('data-add','data-long="1" data-add').replace('>Added<','>Added to cart<');
+ $('#addw').innerHTML=addBtn('p:'+x.id).replace('btn sm','btn full').replace('data-add','data-long="1" data-add').replace('>Added<','>Added to cart<');
+ H.mbar(`<div class="mp"><b>${inr(x.p)}</b><s>${inr(x.m)}</s></div><a class="btn" href="cart.html" id="mb-book">Book now</a>`);
+ $('#mb-book').onclick=()=>H.add('p:'+x.id);
  $('#booknow').onclick=()=>H.add('p:'+x.id);
  $('#inch').textContent=`Includes ${x.c} tests`;
  sel=0;tabs(x);

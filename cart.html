@@ -8,10 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#105CF5">
 <link rel="icon" href="assets/aurea-mark.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="nobar">
 <div id="hdr"></div>
 <main>
 
@@ -49,10 +50,10 @@
         <h2 class="step-h"><i>2</i>Patient and address</h2>
         <div class="f2"><div><label for="b-name">Patient name</label><input id="b-name" autocomplete="name" placeholder="Full name"></div>
         <div><label for="b-phone">Mobile number</label><div class="ph"><span>+91</span><input id="b-phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10 digit number"></div></div></div>
-        <div class="f2"><div><label for="b-age">Age</label><input id="b-age" type="number" inputmode="numeric" min="1" max="110" placeholder="Years"></div>
+        <div class="f2 keep"><div><label for="b-age">Age</label><input id="b-age" type="number" inputmode="numeric" min="1" max="110" placeholder="Years"></div>
         <div><label for="b-sex">Gender</label><select id="b-sex"><option value="">Select</option><option>Female</option><option>Male</option><option>Other</option></select></div></div>
         <div><label for="b-addr">House, street and area</label><input id="b-addr" autocomplete="street-address" placeholder="Where should we collect the sample?"></div>
-        <div class="f2"><div><label for="b-pin">Pincode</label><input id="b-pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6 digits"></div>
+        <div class="f2 keep"><div><label for="b-pin">Pincode</label><input id="b-pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6 digits"></div>
         <div><label for="b-city">City</label><select id="b-city"><option>Delhi NCR</option><option>Noida</option><option>Gurugram</option><option>Ghaziabad</option><option>Faridabad</option></select></div></div>
         <h2 class="step-h" style="margin-top:10px"><i>3</i>Collection date and time</h2>
         <div><label for="b-date">Date</label><input id="b-date" type="date"></div>
@@ -65,6 +66,7 @@
           <label><input type="radio" name="slot" id="s6" value="6–8 pm"><span>6–8 pm</span></label>
         </div>
         <p class="ok" id="b-ok" role="status"></p>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:14px"><span style="color:var(--ink);font-weight:600">To pay</span><b id="t-p2" style="font:800 22px 'Plus Jakarta Sans',sans-serif"></b></div>
         <button class="btn" type="submit" id="b-go">Confirm booking</button>
         <p class="fine">Preview only: bookings aren't sent anywhere yet, and no payment is taken.</p>
       </form>
@@ -92,14 +94,17 @@ const empty=`<div class="empty"><span class="ic">${ic('cart')}</span><h3>Your ca
 const draw=()=>{const L=H.getCart().map(H.item).filter(Boolean);
  $('#items').innerHTML=L.length?L.map(x=>`<div class="it"><div><h3>${esc(x.n)}</h3><p>${esc(x.sub)} · <s>${inr(x.m)}</s></p></div><b>${inr(x.p)}</b><button class="rm" type="button" data-rm="${x.k}" aria-label="Remove ${esc(x.n)}">${ic('trash')}</button></div>`).join(''):empty;
  const m=L.reduce((a,x)=>a+x.m,0),p=L.reduce((a,x)=>a+x.p,0);
- $('#t-m').textContent=inr(m);$('#t-d').textContent='− '+inr(m-p);$('#t-p').textContent=inr(p);
+ $('#t-m').textContent=inr(m);$('#t-p2').textContent=inr(p);$('#t-d').textContent='− '+inr(m-p);$('#t-p').textContent=inr(p);
  $('#b-go').disabled=!L.length;$('#b-go').style.opacity=L.length?1:.5;};
 draw();document.addEventListener('cart',draw);
 $('#items').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;H.setCart(H.getCart().filter(k=>k!==b.dataset.rm))});
-const d=$('#b-date');if(!d.value){const t=new Date();t.setDate(t.getDate()+1);d.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');}
+const ymd=t=>t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+const d=$('#b-date');const now=new Date();d.min=ymd(now);const mx=new Date();mx.setDate(mx.getDate()+30);d.max=ymd(mx);if(!d.value){const t=new Date();t.setDate(t.getDate()+1);d.value=ymd(t);}
 $('#bf').addEventListener('submit',e=>{e.preventDefault();const ok=$('#b-ok');
- const miss=[];if(!$('#b-name').value.trim())miss.push('name');if(!/^\d{10}$/.test($('#b-phone').value.trim()))miss.push('10 digit mobile number');if(!$('#b-addr').value.trim())miss.push('address');if(!/^\d{6}$/.test($('#b-pin').value.trim()))miss.push('6 digit pincode');
- if(miss.length){ok.textContent='Please add the '+miss.join(', ')+'.';ok.classList.add('show');return}
+ const chk=[['#b-name','patient name',v=>v.trim()],['#b-phone','10 digit mobile number',v=>/^\d{10}$/.test(v.trim())],['#b-addr','address',v=>v.trim()],['#b-pin','6 digit pincode',v=>/^\d{6}$/.test(v.trim())],['#b-date','collection date',v=>v&&v>=d.min&&v<=d.max]];
+ const bad=chk.filter(([s,,f])=>!f($(s).value));
+ chk.forEach(([s])=>$(s).removeAttribute('aria-invalid'));bad.forEach(([s])=>$(s).setAttribute('aria-invalid','true'));
+ if(bad.length){const n=bad.map(b=>b[1]);ok.textContent='Please add the '+(n.length>1?n.slice(0,-1).join(', ')+' and '+n[n.length-1]:n[0])+'.';ok.classList.add('show');$(bad[0][0]).focus();return}
  const slot=document.querySelector('input[name=slot]:checked').value;
  ok.textContent=`Thanks. On the live site this would book your home collection on ${d.value}, ${slot}. This preview doesn’t send bookings yet.`;ok.classList.add('show')});
 

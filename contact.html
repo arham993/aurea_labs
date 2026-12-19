@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#105CF5">
 <link rel="icon" href="assets/aurea-mark.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -65,7 +66,9 @@ H.boot();
 document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
 $('#faq').innerHTML=faqs(FAQ);
 $('#cf').addEventListener('submit',e=>{e.preventDefault();const ok=$('#c-ok');
- if(!$('#c-name').value.trim()||!/^\d{10}$/.test($('#c-phone').value.trim())){ok.textContent='Please add your name and a 10 digit mobile number.';ok.classList.add('show');return}
+ const chk=[['#c-name','your name',v=>v.trim()],['#c-phone','a 10 digit mobile number',v=>/^\d{10}$/.test(v.trim())],['#c-email','a valid email address',v=>!v.trim()||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim())]];
+ const bad=chk.filter(([s,,f])=>!f($(s).value));chk.forEach(([s])=>$(s).removeAttribute('aria-invalid'));bad.forEach(([s])=>$(s).setAttribute('aria-invalid','true'));
+ if(bad.length){const n=bad.map(b=>b[1]);ok.textContent='Please add '+(n.length>1?n.slice(0,-1).join(', ')+' and '+n[n.length-1]:n[0])+'.';ok.classList.add('show');$(bad[0][0]).focus();return}
  ok.textContent='Thanks. On the live site our advisor would call you back. This preview doesn’t send messages yet.';ok.classList.add('show');e.target.reset()});
 
 }

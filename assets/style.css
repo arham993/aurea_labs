@@ -50,6 +50,12 @@ img,svg{display:block;max-width:100%}
 .cartb i:empty{display:none}
 .menu{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;place-items:center;color:var(--ink)}
 .menu svg{width:22px;height:22px}
+.msrch{display:none}
+[aria-invalid=true]{border-color:var(--blue)!important;box-shadow:0 0 0 3px rgba(157,187,255,.45)}
+.full{width:100%}
+.mbar .mp{display:flex;flex-direction:column;justify-content:center;line-height:1.15}
+.mbar .mp b{font:800 20px "Plus Jakarta Sans",sans-serif}
+.mbar .mp s{font-size:13px;color:var(--grey)}
 .r2{background:var(--off);border-top:1px solid var(--line)}
 .r2 .wrap{display:flex;align-items:center;gap:6px;min-height:52px}
 .r2 nav{display:flex;gap:4px;flex-wrap:wrap}
@@ -177,7 +183,8 @@ footer .logo small{color:#9a9a9a}
 .fbot p{font-size:13px}
 
 /* toast + mobile bar */
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;z-index:60;transition:.2s;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;z-index:60;transition:.2s;display:flex;gap:16px;justify-content:space-between;align-items:center;width:max-content;max-width:calc(100% - 32px);white-space:nowrap}
+.toast a{min-height:32px;display:inline-flex;align-items:center}
 .toast a{color:var(--lb);font-weight:600}
 .toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .mbar{display:none}
@@ -197,21 +204,44 @@ footer .logo small{color:#9a9a9a}
   .r2 nav{flex-direction:column}
   .r2 nav a{padding:12px 14px}
   .tel{margin:6px 14px 10px}
+  .msrch{display:grid;gap:10px;padding:6px 0 10px}
+  .msrch .srch{display:block;max-width:none}
+  .msrch .city{display:flex}
+  .msrch .city select{flex:1}
   .tlist{grid-template-columns:minmax(0,1fr)}
   .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .cta{grid-template-columns:minmax(0,1fr);padding:30px}
   .sec{padding:56px 0}
 }
 @media(max-width:600px){
+  html{scroll-padding-top:80px}
   .wrap{padding:0 16px}
   .r1{gap:10px;height:64px}
+  .sec{padding:44px 0}
+  .head{margin-bottom:20px}
+  .head p{font-size:16px}
+  .phead{padding-bottom:28px}
+  .phead p{font-size:16px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tile{flex-direction:column;gap:10px;padding:14px}
+  .tile p{font-size:13px}
+  .tile .ic{width:40px;height:40px;border-radius:12px}
+  .steps5{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .steps5 li{scroll-snap-align:start}
+  .f2.keep{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .box{padding:18px;border-radius:18px}
+  .cta{padding:26px;border-radius:22px}
+  .pcard{padding:16px}
+  footer{padding-top:40px;margin-top:48px}
+  .fgrid{gap:24px 16px}
+  .fgrid>div:first-child,.fgrid>div:last-child{grid-column:1/-1}
+  details.q summary{font-size:16px;padding:16px 0}
   .city{display:none}
   .cartb span{display:none}
   .logo small{display:none}
-  .grid,.tiles,.f2{grid-template-columns:minmax(0,1fr)}
-  .steps5{grid-template-columns:minmax(0,1fr)}
+  .grid,.f2{grid-template-columns:minmax(0,1fr)}
   .rail{grid-auto-columns:85%}
-  .fgrid{grid-template-columns:minmax(0,1fr)}
+  .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .slots{grid-template-columns:repeat(2,minmax(0,1fr))}
   .trow ul{columns:1}
   .mbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
@@ -219,3 +249,5 @@ footer .logo small{color:#9a9a9a}
   .toast{bottom:84px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:600px){body.nobar{padding-bottom:0}body.nobar .mbar{display:none}}

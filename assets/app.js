@@ -8,7 +8,7 @@ window.H = (() => {
     diabetes: '<path d="M12 2.7l5.7 5.6a8 8 0 1 1-11.4 0z"/><path d="M8.5 14.5a3.5 3.5 0 0 0 3.5 3.5"/>',
     thyroid: '<path d="M12 7v12"/><path d="M12 9C10.5 6 6 5 5 8s1 8 7 9"/><path d="M12 9c1.5-3 6-4 7-1s-1 8-7 9"/>',
     vitamin: '<path d="M10.5 20.5l10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z"/><path d="M8.5 8.5l7 7"/>',
-    liver: '<path d="M3 9c0-3 3-5 9-5s9 2 9 5c0 5-6 6-9 11C9 15 3 14 3 9z"/>',
+    liver: '<path d="M3.5 9.5C4 6 7.5 4.5 12 4.5c4.5 0 8.5 1.2 8.5 4 0 3.4-4.4 4.3-8 8.6-1.7-3.3-9.6-3.3-9-7.6z"/><path d="M12 8v4"/>',
     kidney: '<path d="M9 3C5 3 3 7 3 11s2 10 6 10 4-4 4-7-3-3-3-5 2-2 2-3-1-3-3-3z"/><path d="M13 12h4l3 4"/>',
     fever: '<path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/>',
     women: '<circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 18h6"/>',
@@ -41,6 +41,7 @@ window.H = (() => {
     left: '<path d="M15 18l-6-6 6-6"/>',
     right: '<path d="M9 18l6-6-6-6"/>',
     menu: '<path d="M3 6h18M3 12h18M3 18h18"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
     trash: '<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/>',
     mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
   };
@@ -117,7 +118,7 @@ window.H = (() => {
 
   let tt;
   const toast = (msg, link) => { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); }
-    t.innerHTML = esc(msg) + (link ? ' <a href="cart.html">View cart</a>' : ''); t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 3200); };
+    t.innerHTML = esc(msg) + (link ? ' <a href="cart.html">View cart</a>' : ''); t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 5000); };
 
   /* ---------- shared pieces ---------- */
   const LOGO = '<img src="assets/aurea-mark.png" width="46" height="40" alt="">';
@@ -138,6 +139,8 @@ window.H = (() => {
     <div class="r2" id="r2">
       <div class="wrap">
         <nav aria-label="Main">${NAV.map(([h, l]) => `<a href="${h}"${h === here ? ' aria-current="page"' : ''}>${l}</a>`).join('')}</nav>
+        <div class="msrch"><form class="srch" role="search" id="m-search">${ic('search')}<input type="search" id="m-q" placeholder="Search tests and packages" aria-label="Search tests and packages"></form>
+          <label class="city" for="m-city">${ic('pin')}<select id="m-city" aria-label="Your city"><option>Delhi NCR</option><option>Noida</option><option>Gurugram</option><option>Ghaziabad</option><option>Faridabad</option></select></label></div>
         <a class="tel" href="contact.html">${ic('phone')}Call: number to be added</a>
       </div>
     </div>
@@ -196,11 +199,14 @@ window.H = (() => {
     if (f) f.outerHTML = footer();
     badge();
     const m = $('.menu'), r2 = $('#r2');
-    m && m.addEventListener('click', () => { const o = r2.classList.toggle('open'); m.setAttribute('aria-expanded', o); });
-    const fs = $('#top-search');
-    fs && fs.addEventListener('submit', e => { e.preventDefault(); try { sessionStorage.setItem('aurea-q', $('#top-q').value.trim()); } catch (_) {} location.href = 'tests.html'; });
-    const cs = $('#city-sel');
-    if (cs) { try { const v = localStorage.getItem('aurea-city'); if (v) cs.value = v; } catch (_) {} cs.addEventListener('change', () => { try { localStorage.setItem('aurea-city', cs.value); } catch (_) {} }); }
+    const setMenu = o => { r2.classList.toggle('open', o); m.setAttribute('aria-expanded', o); m.setAttribute('aria-label', o ? 'Close menu' : 'Menu'); m.innerHTML = ic(o ? 'close' : 'menu'); };
+    m && m.addEventListener('click', () => setMenu(!r2.classList.contains('open')));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && r2.classList.contains('open')) { setMenu(false); m.focus(); } });
+    [['#top-search', '#top-q'], ['#m-search', '#m-q']].forEach(([f, q]) => { const fs = $(f); fs && fs.addEventListener('submit', e => { e.preventDefault(); try { sessionStorage.setItem('aurea-q', $(q).value.trim()); } catch (_) {} if (here === 'tests.html') { location.reload(); } else location.href = 'tests.html'; }); });
+    const cities = ['#city-sel', '#m-city'].map(s => $(s)).filter(Boolean);
+    let cv = ''; try { cv = localStorage.getItem('aurea-city') || ''; } catch (_) {}
+    cities.forEach(cs => { if (cv) cs.value = cv; cs.addEventListener('change', () => { cities.forEach(o => o.value = cs.value); try { localStorage.setItem('aurea-city', cs.value); } catch (_) {} }); });
+    document.addEventListener('input', e => { const t = e.target; if (t.matches('input[type=tel],input[inputmode=numeric]:not([type=number])')) { const v = t.value.replace(/\D/g, ''); if (v !== t.value) t.value = v; } if (t.getAttribute('aria-invalid') === 'true') t.removeAttribute('aria-invalid'); });
     document.addEventListener('click', e => {
       const b = e.target.closest('[data-add]'); if (!b) return;
       const added = toggle(b.dataset.add);
@@ -214,5 +220,6 @@ window.H = (() => {
     });
   };
 
-  return { ic, G, PK, CATS, FAQ, inr, off, esc, $, pcard, trow, addBtn, faqs, getCart, setCart, add, item, toast, boot };
+  const mbar = html => { const b = $('.mbar'); if (b) b.innerHTML = html; };
+  return { mbar, ic, G, PK, CATS, FAQ, inr, off, esc, $, pcard, trow, addBtn, faqs, getCart, setCart, add, item, toast, boot };
 })();
