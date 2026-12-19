@@ -3,7 +3,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:150px}
 body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3,h4{font-family:"Plus Jakarta Sans",Inter,sans-serif;color:var(--ink);margin:0;line-height:1.12}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;color:var(--ink);margin:0;line-height:1.12}
 h1{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.025em}
 h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:-.02em}
 h3{font-size:18px}
@@ -32,7 +32,7 @@ img,svg{display:block;max-width:100%}
 .top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
 .r1{display:flex;align-items:center;gap:16px;height:80px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
-.logo b{display:block;letter-spacing:.01em;font:800 21px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;line-height:1}
+.logo b{display:block;letter-spacing:.01em;font:700 21px "Space Grotesk",sans-serif;letter-spacing:-.02em;line-height:1}
 .logo small{display:block;font-size:11px;color:var(--grey);margin-top:3px}
 .logo em{font-style:normal;color:var(--blue)}
 .logo img{height:62px;width:auto}
@@ -56,7 +56,7 @@ footer .logo img{height:72px}
 [aria-invalid=true]{border-color:var(--blue)!important;box-shadow:0 0 0 3px rgba(157,187,255,.45)}
 .full{width:100%}
 .mbar .mp{display:flex;flex-direction:column;justify-content:center;line-height:1.15}
-.mbar .mp b{font:800 20px "Plus Jakarta Sans",sans-serif}
+.mbar .mp b{font:700 20px "Space Grotesk",sans-serif}
 .mbar .mp s{font-size:13px;color:var(--grey)}
 .r2{background:var(--off);border-top:1px solid var(--line)}
 .r2 .wrap{display:flex;align-items:center;gap:6px;min-height:52px}
@@ -96,7 +96,7 @@ footer .logo img{height:72px}
 .incl{display:flex;flex-wrap:wrap;gap:6px}
 .incl span{font-size:13px;background:var(--off);border:1px solid var(--line);color:var(--ink);padding:4px 10px;border-radius:8px}
 .pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
-.pr strong{font:800 26px "Plus Jakarta Sans",sans-serif}
+.pr strong{font:700 26px "Space Grotesk",sans-serif}
 .pr s{color:var(--grey)}
 .pr em{font-style:normal;color:var(--blue);font-weight:600;font-size:14px}
 .acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
@@ -115,7 +115,7 @@ footer .logo img{height:72px}
 .trow h3{font-size:16px}
 .trow p{font-size:13px;margin-top:3px}
 .trow .side{display:flex;align-items:center;gap:12px}
-.trow b{font:700 18px "Plus Jakarta Sans",sans-serif;white-space:nowrap}
+.trow b{font:700 18px "Space Grotesk",sans-serif;white-space:nowrap}
 .trow details{grid-column:1/-1;border-top:1px solid var(--line);padding-top:8px}
 .trow summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--blue);list-style:none;min-height:32px;display:flex;align-items:center}
 .trow summary::-webkit-details-marker{display:none}
@@ -130,7 +130,7 @@ footer .logo img{height:72px}
 /* steps */
 .steps5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s;list-style:none;margin:0;padding:0}
 .steps5 li{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;position:relative}
-.steps5 li::before{counter-increment:s;content:counter(s);position:absolute;top:16px;right:18px;font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--off)}
+.steps5 li::before{counter-increment:s;content:counter(s);position:absolute;top:16px;right:18px;font:700 30px "Space Grotesk",sans-serif;color:var(--off)}
 .steps5 .tagw{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:var(--off);padding:3px 9px;border-radius:6px;margin:14px 0 8px}
 .steps5 h3{font-size:16px;margin-bottom:6px}
 .steps5 p{font-size:14px}
@@ -139,7 +139,7 @@ footer .logo img{height:72px}
 
 /* faq */
 details.q{border-bottom:1px solid var(--line)}
-details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font:700 17px "Plus Jakarta Sans",sans-serif;color:var(--ink)}
+details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font:700 17px "Space Grotesk",sans-serif;color:var(--ink)}
 details.q summary::-webkit-details-marker{display:none}
 details.q summary::after{content:"+";font:400 26px/1 Inter,sans-serif;color:var(--blue);flex:none}
 details.q[open] summary::after{content:"−"}
