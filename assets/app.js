@@ -121,7 +121,7 @@ window.H = (() => {
     t.innerHTML = esc(msg) + (link ? ' <a href="cart.html">View cart</a>' : ''); t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 5000); };
 
   /* ---------- shared pieces ---------- */
-  const LOGO = '<img src="assets/aurea-logo.png" width="420" height="313" alt="Aurea Labs, the gold standard in diagnostics">';
+  const LOGO = '<img src="assets/aurea-logo.png?v=4" width="420" height="313" alt="Aurea Labs, the gold standard in diagnostics">';
   const NAV = [['index.html', 'Home'], ['packages.html', 'Health packages'], ['tests.html', 'Lab tests'], ['home-collection.html', 'Home collection'], ['about.html', 'About us'], ['contact.html', 'Contact']];
   const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
 
