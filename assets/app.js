@@ -121,14 +121,14 @@ window.H = (() => {
     t.innerHTML = esc(msg) + (link ? ' <a href="cart.html">View cart</a>' : ''); t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 5000); };
 
   /* ---------- shared pieces ---------- */
-  const LOGO = '<img src="assets/aurea-mark.png" width="46" height="40" alt="">';
+  const LOGO = '<img src="assets/aurea-logo.png" width="420" height="313" alt="Aurea Labs, the gold standard in diagnostics">';
   const NAV = [['index.html', 'Home'], ['packages.html', 'Health packages'], ['tests.html', 'Lab tests'], ['home-collection.html', 'Home collection'], ['about.html', 'About us'], ['contact.html', 'Contact']];
   const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
 
   const header = () => `
   <header class="top">
     <div class="wrap r1">
-      <a class="logo" href="index.html" aria-label="Aurea Labs home">${LOGO}<span><b>AUREA <em>Labs</em></b><small>The gold standard in diagnostics</small></span></a>
+      <a class="logo" href="index.html" aria-label="Aurea Labs home">${LOGO}</a>
       <label class="city" for="city-sel">${ic('pin')}<span class="sr" hidden>City</span><select id="city-sel" aria-label="Your city"><option>Delhi NCR</option><option>Noida</option><option>Gurugram</option><option>Ghaziabad</option><option>Faridabad</option></select></label>
       <form class="srch" role="search" id="top-search">${ic('search')}<input type="search" id="top-q" placeholder="Search tests and packages" aria-label="Search tests and packages"></form>
       <div class="tright">
@@ -151,7 +151,7 @@ window.H = (() => {
     <div class="wrap">
       <div class="fgrid">
         <div>
-          <a class="logo" href="index.html">${LOGO}<span><b>AUREA <em>Labs</em></b><small>The gold standard in diagnostics</small></span></a>
+          <a class="logo" href="index.html">${LOGO}</a>
           <p style="margin-top:16px;max-width:320px">Blood tests and health checkups with home sample collection and reports you can understand.</p>
         </div>
         <div><h4>Packages</h4><ul>${['full-body', 'heart', 'diabetes', 'thyroid', 'vitamins', 'women'].map(c => `<li><a href="packages.html#${c}">${CATS.find(x => x[0] === c)[1]}</a></li>`).join('')}</ul></div>
