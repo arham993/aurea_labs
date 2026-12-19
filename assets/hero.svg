@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-label="Illustration of blood sample tubes in a rack beside a printed Aurea Labs report and a phone showing the report is ready" xmlns:c2pa="http://c2pa.org/manifest">
+        <defs>
+          <linearGradient id="bl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a1520"/><stop offset=".45" stop-color="#a3212e"/><stop offset="1" stop-color="#6c111b"/></linearGradient>
+          <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".3" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient>
+          <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0846C7" flood-opacity=".16"/></filter>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#9DBBFF"/></pattern>
+        </defs>
+        <rect x="24" y="40" width="512" height="440" rx="36" fill="#F5F7FA"/>
+        <circle cx="430" cy="150" r="110" fill="#9DBBFF" opacity=".35"/>
+        <rect x="40" y="380" width="120" height="80" fill="url(#dots)" opacity=".7"/>
+
+        <!-- report sheet -->
+        <g filter="url(#sh)" transform="rotate(-4 190 250)">
+          <rect x="70" y="72" width="250" height="340" rx="14" fill="#fff"/>
+          <rect x="70" y="72" width="250" height="56" rx="14" fill="#105CF5"/>
+          <rect x="70" y="112" width="250" height="16" fill="#105CF5"/>
+          <path d="M100 86c3.4 4.4 5.6 7.6 5.6 10.6a5.6 5.6 0 0 1-11.2 0c0-3 2.2-6.2 5.6-10.6z" fill="#fff"/>
+          <text x="114" y="101" font-family="Plus Jakarta Sans,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#fff">Aurea Labs</text>
+          <text x="114" y="116" font-family="Inter,Helvetica,Arial,sans-serif" font-size="9" fill="#dbe6ff">Smart health report</text>
+          <text x="90" y="156" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" fill="#666">Patient</text>
+          <rect x="90" y="162" width="96" height="7" rx="3.5" fill="#101010" opacity=".8"/>
+          <text x="220" y="156" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" fill="#666">Collected</text>
+          <rect x="220" y="162" width="70" height="7" rx="3.5" fill="#101010" opacity=".8"/>
+          <line x1="90" y1="186" x2="300" y2="186" stroke="#E5E7EB" stroke-width="1.5"/>
+          <g font-family="Inter,Helvetica,Arial,sans-serif" font-size="10.5" fill="#101010">
+            <text x="90" y="210">HbA1c</text><text x="300" y="210" text-anchor="end" font-weight="600">5.4 %</text>
+            <rect x="90" y="218" width="210" height="5" rx="2.5" fill="#E5E7EB"/><rect x="140" y="218" width="110" height="5" fill="#9DBBFF"/><circle cx="182" cy="220.5" r="5.5" fill="#105CF5" stroke="#fff" stroke-width="2"/>
+            <text x="90" y="250">TSH</text><text x="300" y="250" text-anchor="end" font-weight="600">2.1 µIU/mL</text>
+            <rect x="90" y="258" width="210" height="5" rx="2.5" fill="#E5E7EB"/><rect x="140" y="258" width="110" height="5" fill="#9DBBFF"/><circle cx="196" cy="260.5" r="5.5" fill="#105CF5" stroke="#fff" stroke-width="2"/>
+            <text x="90" y="290">Vitamin D</text><text x="300" y="290" text-anchor="end" font-weight="600">18 ng/mL</text>
+            <rect x="90" y="298" width="210" height="5" rx="2.5" fill="#E5E7EB"/><rect x="140" y="298" width="110" height="5" fill="#9DBBFF"/><circle cx="120" cy="300.5" r="5.5" fill="#fff" stroke="#105CF5" stroke-width="2.5"/>
+            <text x="90" y="330">LDL cholesterol</text><text x="300" y="330" text-anchor="end" font-weight="600">96 mg/dL</text>
+            <rect x="90" y="338" width="210" height="5" rx="2.5" fill="#E5E7EB"/><rect x="140" y="338" width="110" height="5" fill="#9DBBFF"/><circle cx="166" cy="340.5" r="5.5" fill="#105CF5" stroke="#fff" stroke-width="2"/>
+          </g>
+          <rect x="90" y="364" width="120" height="6" rx="3" fill="#E5E7EB"/>
+          <rect x="90" y="378" width="80" height="6" rx="3" fill="#E5E7EB"/>
+          <path d="M236 382c8-14 14 6 22-6s10 4 18-4" fill="none" stroke="#105CF5" stroke-width="2" stroke-linecap="round"/>
+          <text x="236" y="398" font-family="Inter,Helvetica,Arial,sans-serif" font-size="8" fill="#666">Pathologist</text>
+        </g>
+
+        <!-- phone -->
+        <g filter="url(#sh)" transform="rotate(6 450 150) translate(40 -22) scale(0.86)">
+          <rect x="378" y="58" width="148" height="236" rx="24" fill="#101010"/>
+          <rect x="386" y="66" width="132" height="220" rx="18" fill="#fff"/>
+          <rect x="430" y="72" width="44" height="8" rx="4" fill="#101010"/>
+          <circle cx="452" cy="128" r="24" fill="#F5F7FA"/>
+          <circle cx="452" cy="128" r="16" fill="#105CF5"/>
+          <path d="M445 128l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="452" y="174" text-anchor="middle" font-family="Plus Jakarta Sans,Inter,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#101010">Your report</text>
+          <text x="452" y="190" text-anchor="middle" font-family="Plus Jakarta Sans,Inter,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#101010">is ready</text>
+          <rect x="402" y="204" width="100" height="6" rx="3" fill="#E5E7EB"/>
+          <rect x="414" y="216" width="76" height="6" rx="3" fill="#E5E7EB"/>
+          <rect x="402" y="240" width="100" height="28" rx="9" fill="#105CF5"/>
+          <text x="452" y="258" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="10" font-weight="600" fill="#fff">View report</text>
+        </g>
+
+        <!-- tube rack -->
+        <g>
+          <ellipse cx="420" cy="458" rx="130" ry="10" fill="#0846C7" opacity=".08"/>
+          <rect x="296" y="300" width="248" height="14" rx="5" fill="#d7dbe2"/>
+          <g id="tubes">
+            <!-- tube 1 lavender -->
+            <g transform="translate(312 250)">
+              <rect x="0" y="40" width="30" height="160" rx="15" fill="#eef1f6" stroke="#cfd5de"/>
+              <rect x="2" y="104" width="26" height="94" rx="13" fill="url(#bl)"/>
+              <rect x="3" y="70" width="24" height="60" rx="2" fill="#fff" stroke="#E5E7EB"/>
+              <g stroke="#101010" stroke-width="1.1"><line x1="7" y1="96" x2="7" y2="124"/><line x1="10" y1="96" x2="10" y2="124"/><line x1="12" y1="96" x2="12" y2="124" stroke-width="2"/><line x1="16" y1="96" x2="16" y2="124"/><line x1="19" y1="96" x2="19" y2="124" stroke-width="2"/><line x1="23" y1="96" x2="23" y2="124"/></g>
+              <rect x="6" y="76" width="18" height="4" rx="2" fill="#9DBBFF"/><rect x="6" y="84" width="12" height="3" rx="1.5" fill="#E5E7EB"/>
+              <rect x="0" y="42" width="8" height="150" rx="4" fill="url(#gl)" opacity=".7"/>
+              <rect x="-3" y="12" width="36" height="34" rx="7" fill="#8b6fd6"/><rect x="-3" y="12" width="36" height="9" rx="4" fill="#a891e6"/>
+              <g stroke="#7559c4" stroke-width="1.4"><line x1="4" y1="24" x2="4" y2="42"/><line x1="11" y1="24" x2="11" y2="42"/><line x1="18" y1="24" x2="18" y2="42"/><line x1="25" y1="24" x2="25" y2="42"/></g>
+            </g>
+            <!-- tube 2 red -->
+            <g transform="translate(358 250)">
+              <rect x="0" y="40" width="30" height="160" rx="15" fill="#eef1f6" stroke="#cfd5de"/>
+              <rect x="2" y="118" width="26" height="80" rx="13" fill="url(#bl)"/>
+              <rect x="3" y="70" width="24" height="60" rx="2" fill="#fff" stroke="#E5E7EB"/>
+              <g stroke="#101010" stroke-width="1.1"><line x1="7" y1="96" x2="7" y2="124" stroke-width="2"/><line x1="11" y1="96" x2="11" y2="124"/><line x1="14" y1="96" x2="14" y2="124"/><line x1="17" y1="96" x2="17" y2="124" stroke-width="2"/><line x1="21" y1="96" x2="21" y2="124"/><line x1="23" y1="96" x2="23" y2="124"/></g>
+              <rect x="6" y="76" width="18" height="4" rx="2" fill="#9DBBFF"/><rect x="6" y="84" width="14" height="3" rx="1.5" fill="#E5E7EB"/>
+              <rect x="0" y="42" width="8" height="150" rx="4" fill="url(#gl)" opacity=".7"/>
+              <rect x="-3" y="12" width="36" height="34" rx="7" fill="#d64545"/><rect x="-3" y="12" width="36" height="9" rx="4" fill="#e66a6a"/>
+              <g stroke="#b83737" stroke-width="1.4"><line x1="4" y1="24" x2="4" y2="42"/><line x1="11" y1="24" x2="11" y2="42"/><line x1="18" y1="24" x2="18" y2="42"/><line x1="25" y1="24" x2="25" y2="42"/></g>
+            </g>
+            <!-- tube 3 gold -->
+            <g transform="translate(404 250)">
+              <rect x="0" y="40" width="30" height="160" rx="15" fill="#eef1f6" stroke="#cfd5de"/>
+              <rect x="2" y="150" width="26" height="18" fill="#efe6c8"/>
+              <rect x="2" y="166" width="26" height="32" rx="13" fill="url(#bl)"/>
+              <rect x="2" y="112" width="26" height="40" fill="#f3d98a" opacity=".85"/>
+              <rect x="3" y="70" width="24" height="60" rx="2" fill="#fff" stroke="#E5E7EB"/>
+              <g stroke="#101010" stroke-width="1.1"><line x1="7" y1="96" x2="7" y2="124"/><line x1="9" y1="96" x2="9" y2="124"/><line x1="13" y1="96" x2="13" y2="124" stroke-width="2"/><line x1="17" y1="96" x2="17" y2="124"/><line x1="20" y1="96" x2="20" y2="124"/><line x1="23" y1="96" x2="23" y2="124" stroke-width="2"/></g>
+              <rect x="6" y="76" width="18" height="4" rx="2" fill="#9DBBFF"/><rect x="6" y="84" width="10" height="3" rx="1.5" fill="#E5E7EB"/>
+              <rect x="0" y="42" width="8" height="150" rx="4" fill="url(#gl)" opacity=".7"/>
+              <rect x="-3" y="12" width="36" height="34" rx="7" fill="#e8b33a"/><rect x="-3" y="12" width="36" height="9" rx="4" fill="#f2c95e"/>
+              <g stroke="#cf9a22" stroke-width="1.4"><line x1="4" y1="24" x2="4" y2="42"/><line x1="11" y1="24" x2="11" y2="42"/><line x1="18" y1="24" x2="18" y2="42"/><line x1="25" y1="24" x2="25" y2="42"/></g>
+            </g>
+            <!-- tube 4 grey -->
+            <g transform="translate(450 250)">
+              <rect x="0" y="40" width="30" height="160" rx="15" fill="#eef1f6" stroke="#cfd5de"/>
+              <rect x="2" y="128" width="26" height="70" rx="13" fill="url(#bl)"/>
+              <rect x="3" y="70" width="24" height="60" rx="2" fill="#fff" stroke="#E5E7EB"/>
+              <g stroke="#101010" stroke-width="1.1"><line x1="6" y1="96" x2="6" y2="124"/><line x1="10" y1="96" x2="10" y2="124" stroke-width="2"/><line x1="14" y1="96" x2="14" y2="124"/><line x1="16" y1="96" x2="16" y2="124"/><line x1="20" y1="96" x2="20" y2="124" stroke-width="2"/><line x1="24" y1="96" x2="24" y2="124"/></g>
+              <rect x="6" y="76" width="18" height="4" rx="2" fill="#9DBBFF"/><rect x="6" y="84" width="13" height="3" rx="1.5" fill="#E5E7EB"/>
+              <rect x="0" y="42" width="8" height="150" rx="4" fill="url(#gl)" opacity=".7"/>
+              <rect x="-3" y="12" width="36" height="34" rx="7" fill="#98a1ad"/><rect x="-3" y="12" width="36" height="9" rx="4" fill="#b3bac4"/>
+              <g stroke="#808a97" stroke-width="1.4"><line x1="4" y1="24" x2="4" y2="42"/><line x1="11" y1="24" x2="11" y2="42"/><line x1="18" y1="24" x2="18" y2="42"/><line x1="25" y1="24" x2="25" y2="42"/></g>
+            </g>
+            <!-- tube 5 light blue -->
+            <g transform="translate(496 250)">
+              <rect x="0" y="40" width="30" height="160" rx="15" fill="#eef1f6" stroke="#cfd5de"/>
+              <rect x="2" y="140" width="26" height="58" rx="13" fill="url(#bl)"/>
+              <rect x="3" y="70" width="24" height="60" rx="2" fill="#fff" stroke="#E5E7EB"/>
+              <g stroke="#101010" stroke-width="1.1"><line x1="7" y1="96" x2="7" y2="124" stroke-width="2"/><line x1="10" y1="96" x2="10" y2="124"/><line x1="13" y1="96" x2="13" y2="124"/><line x1="17" y1="96" x2="17" y2="124"/><line x1="21" y1="96" x2="21" y2="124" stroke-width="2"/><line x1="24" y1="96" x2="24" y2="124"/></g>
+              <rect x="6" y="76" width="18" height="4" rx="2" fill="#9DBBFF"/><rect x="6" y="84" width="11" height="3" rx="1.5" fill="#E5E7EB"/>
+              <rect x="0" y="42" width="8" height="150" rx="4" fill="url(#gl)" opacity=".7"/>
+              <rect x="-3" y="12" width="36" height="34" rx="7" fill="#6fa8ff"/><rect x="-3" y="12" width="36" height="9" rx="4" fill="#9DBBFF"/>
+              <g stroke="#4f8ef0" stroke-width="1.4"><line x1="4" y1="24" x2="4" y2="42"/><line x1="11" y1="24" x2="11" y2="42"/><line x1="18" y1="24" x2="18" y2="42"/><line x1="25" y1="24" x2="25" y2="42"/></g>
+            </g>
+          </g>
+          <rect x="296" y="380" width="248" height="74" rx="10" fill="#105CF5"/>
+          <rect x="296" y="380" width="248" height="10" rx="5" fill="#0846C7"/>
+          <g fill="#0846C7" opacity=".5"><circle cx="327" cy="420" r="6"/><circle cx="373" cy="420" r="6"/><circle cx="419" cy="420" r="6"/><circle cx="465" cy="420" r="6"/><circle cx="511" cy="420" r="6"/></g>
+          <rect x="304" y="452" width="14" height="10" rx="3" fill="#0846C7"/><rect x="522" y="452" width="14" height="10" rx="3" fill="#0846C7"/>
+        </g>
+
+        <!-- badge -->
+        <g filter="url(#sh)">
+          <rect x="44" y="430" width="226" height="48" rx="24" fill="#fff"/>
+          <circle cx="70" cy="454" r="14" fill="#105CF5"/>
+          <path d="M64 455l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="92" y="450" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#101010">Sample collected at home</text>
+          <text x="92" y="466" font-family="Inter,Helvetica,Arial,sans-serif" font-size="11" fill="#666">Today, 7:40 am</text>
+        </g>
+      <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0OWFjZTIzYS0zZmY3LTRlOGItOWQ3MC1jNjRmYTFlZDZiMDYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIuPnsoRuiUmld0Geb+MJ+cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplOTM4NmI2ZC04NmZkLTRhYmUtODc1Ni1jZjc0OGUwMGNhMzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXjknGkDeGfGTGxfKYjPyCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHYNxiTN5rTjNCIsL4aSbVGgcoFnG/URWPM7WFuSTFv2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIe+mSoN3tvy8reMgBdPBsgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICJpbj2JJOXW152eKe4NzWnHCqWvVUcCcNi6YkRQjOP1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ5YWNlMjNhLTNmZjctNGU4Yi05ZDcwLWM2NGZhMWVkNmIwNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU4NWE0Y2I2LWFhMzAtNGVhNC05ZmM0LTkwNzhmNjEwYTgzZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAdg3GJM3mtOM0IiwvhpJtUaBygWcb9RFY8ztYW5JMW/aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggxlGsvDuFXC7GuzdQNmDGMUuxzrB0M20k+UVZuhHE1GyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggO4pQ6p8JifHPsMTg9Gxx2EzYFdkBz2OOujAaW80n5+t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEtntSKwz3ctXdZyFJQTxHudHtd2clNuCQDPrlGmvFI96lUZ6ue3Trpp4tROWJc1czNBTKaCfl9aKP+k98FB8NU=</c2pa:manifest></metadata></svg>

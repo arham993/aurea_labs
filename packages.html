@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health packages · Aurea Labs</title>
+<meta name="claude:search" content="A listing page of health checkup packages at Aurea Labs. Visitors filter packages by concern such as full body, heart, diabetes, thyroid, vitamins, women and seniors, compare prices and tests, and add packages to their cart. Blue and white card grid like an online lab booking catalogue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<section class="phead">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a><span>›</span><span>Health packages</span></div>
+    <h1 id="ph">Health checkup packages</h1>
+    <p>Packages put together with doctors. Every package includes free home sample collection, a smart report and a free doctor call.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:8px">
+  <div class="wrap">
+    <div class="chips" id="chips" role="group" aria-label="Filter packages by concern"></div>
+    <p id="cnt" class="fine" style="margin-bottom:14px"></p>
+    <div class="grid" id="list"></div>
+    <p class="fine" style="margin-top:18px">Prices, test counts and report times are sample values until Aurea Labs confirms them. Prices may vary by city.</p>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>Not sure which package to pick?</h2><p>Our health advisor can suggest the right tests for your age and needs.</p></div><a class="btn" href="contact.html">Get a call back</a></div>
+  </div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+const draw=()=>{const k=location.hash.slice(1);const c=CATS.find(x=>x[0]===k);
+ $('#chips').innerHTML=`<a class="chip" href="#all" aria-pressed="${!c}">All packages</a>`+CATS.map(([id,l,i])=>`<a class="chip" href="#${id}" aria-pressed="${c&&c[0]===id}">${ic(i)}${l}</a>`).join('');
+ const L=c?PK.filter(p=>p.cat.includes(c[0])):PK;
+ $('#ph').textContent=c?c[1]+' packages':'Health checkup packages';
+ $('#cnt').textContent=L.length+' package'+(L.length>1?'s':'');
+ $('#list').innerHTML=L.map(pcard).join('')||'<p>No packages in this group yet.</p>';
+ document.title=(c?c[1]+' packages':'Health packages')+' · Aurea Labs';};
+draw();addEventListener('hashchange',draw);
+
+}
+</script>
+
+</body>
+</html>

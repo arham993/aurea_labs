@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurea Labs</title>
+<meta name="claude:search" content="The home page of Aurea Labs, a diagnostic lab website for booking blood tests and full body checkups with home sample collection. Visitors search tests, browse packages by health concern, see top booked checkups and learn how home collection works. Clean blue and white medical design with illustrations, like an online lab test booking site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--off),#fff);padding:40px 0 56px}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1 span{color:var(--blue)}
+.hero .lede{font-size:18px;margin-top:14px;max-width:520px}
+.bigs{position:relative;margin-top:26px;max-width:560px}
+.bigs input{min-height:58px;border-radius:16px;padding-left:52px;font-size:17px;box-shadow:0 14px 30px -22px rgba(16,92,245,.6)}
+.bigs svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--grey)}
+.bigs button{position:absolute;right:6px;top:6px;min-height:46px}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;max-width:560px}
+.quick a{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;line-height:1.3}
+.quick a:hover{border-color:var(--blue)}
+.quick .ic{width:40px;height:40px;border-radius:12px}
+.offer{background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 30px 60px -40px rgba(8,70,199,.45)}
+.offer img{width:100%;height:auto}
+.ofr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:6px 6px 2px}
+.ofr h2{font-size:22px}
+.ofr p{font-size:14px;margin-top:4px}
+.ofr .pp{display:flex;align-items:baseline;gap:8px}
+.ofr .pp strong{font:800 28px "Plus Jakarta Sans",sans-serif}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.cat{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);font-weight:600}
+.cat:hover{border-color:var(--blue);box-shadow:0 10px 24px -18px rgba(16,92,245,.7)}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.whoc{border-radius:20px;padding:22px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.whoc:hover{border-color:var(--blue)}
+.whoc .ic{width:56px;height:56px;border-radius:16px;background:var(--blue);color:#fff}
+.whoc .ic svg{width:28px;height:28px}
+.whoc h3{font-size:19px}
+.whoc span{color:var(--blue);font-weight:600;font-size:15px;margin-top:auto}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.why ul{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px}
+.why li{display:flex;gap:16px}
+.why li h3{font-size:17px;margin-bottom:4px}
+.kitw{background:var(--off);border-radius:24px;padding:20px}
+.fem{background:var(--blue);border-radius:28px;padding:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center}
+.fem h2,.fem>div>p{color:#fff}
+.fem>div>p{opacity:.88;margin-top:10px;font-size:17px}
+.fem .chips{margin:20px 0 0}
+.fem .chip{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+.fem .chip svg{color:#fff}
+.fem .chip:hover{background:rgba(255,255,255,.12)}
+.faqg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+@media(max-width:1080px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hg,.why,.fem,.faqg{grid-template-columns:minmax(0,1fr)}.fem{padding:28px}}
+@media(max-width:600px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.quick{grid-template-columns:minmax(0,1fr)}.who{grid-template-columns:minmax(0,1fr)}.bigs button{display:none}.cat{padding:12px;font-size:15px}}
+</style>
+
+<section class="hero">
+  <div class="wrap hg">
+    <div>
+      <h1>Lab tests and health checkups, <span>collected at home</span></h1>
+      <p class="lede">Book a blood test in a minute. A trained phlebotomist visits at your chosen time, and your report reaches your phone after our pathologist checks it.</p>
+      <form class="bigs" id="hs" role="search"><span id="hs-ic"></span><input type="search" id="hs-q" placeholder="Search for CBC, thyroid, vitamin D…" aria-label="Search tests and packages"><button class="btn" type="submit">Search</button></form>
+      <div class="quick">
+        <a href="package.html#smart-full-body"><span class="ic" data-ic="body"></span>Full body checkup</a>
+        <a href="tests.html"><span class="ic" data-ic="flask"></span>Build your own test list</a>
+        <a href="contact.html"><span class="ic" data-ic="chat"></span>Get a call back</a>
+      </div>
+    </div>
+    <div class="offer">
+      <img src="assets/hero.svg" width="560" height="500" alt="Illustration of blood sample tubes in a rack beside a Aurea Labs report and a phone showing the report is ready">
+      <div class="ofr">
+        <div><h2>Smart Full Body Checkup</h2><p id="ofr-sub"></p></div>
+        <div class="pp"><strong id="ofr-p"></strong><s id="ofr-m"></s></div>
+        <a class="btn" href="package.html#smart-full-body" style="width:100%">Book this offer</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:24px">
+  <div class="wrap">
+    <div class="head"><div><h2>Health checkup packages by concern</h2><p>Packages put together with doctors for the most common health needs.</p></div><a class="more" href="packages.html">See all packages</a></div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>Find the right package</h2><p>Based on age, gender and what matters most to you.</p></div></div>
+    <div class="who">
+      <a class="whoc" href="package.html#mens-health"><span class="ic" data-ic="men"></span><h3>For men</h3><p>Heart, sugar and prostate screening for men over 40.</p><span>View package</span></a>
+      <a class="whoc" href="packages.html#women"><span class="ic" data-ic="women"></span><h3>For women</h3><p>Thyroid, iron, vitamin D and bone health checks.</p><span>View packages</span></a>
+      <a class="whoc" href="packages.html#seniors"><span class="ic" data-ic="parents"></span><h3>For parents</h3><p>Complete yearly checkups for people over 60.</p><span>View packages</span></a>
+      <a class="whoc" href="package.html#basic-health"><span class="ic" data-ic="kids"></span><h3>For young adults</h3><p>A simple yearly check of blood, sugar, liver and kidneys.</p><span>View package</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div><h2>More than a test report</h2><p>Every Aurea Labs test comes with these at no extra cost.</p></div></div>
+    <div class="tiles">
+      <div class="tile"><span class="ic" data-ic="report"></span><div><h3>Smart reports</h3><p>Each result shown against its normal range, in plain words.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="steth"></span><div><h3>Free doctor call</h3><p>Talk through your results and what to do next.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="home"></span><div><h3>Home collection</h3><p>Early morning slots so you can test fasting, before work.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="tag"></span><div><h3>Honest pricing</h3><p>The price you see is the price you pay at your door.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" data-rail>
+  <div class="wrap">
+    <div class="head"><div><h2>Top booked health checkups</h2><p>Chosen by doctors, booked most by our patients.</p></div><div class="rnav"><button type="button" data-dir="-1" aria-label="Previous packages" data-icn="left"></button><button type="button" data-dir="1" aria-label="Next packages" data-icn="right"></button></div></div>
+    <div class="rail" id="top" tabindex="0" aria-label="Top booked packages"></div>
+    <p class="fine" style="margin-top:12px">Prices, test counts and report times are sample values until Aurea Labs confirms them.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap why">
+    <div>
+      <h2>Why book your tests with Aurea Labs?</h2>
+      <ul>
+        <li><span class="ic" data-ic="user"></span><div><h3>One-prick collection by trained staff</h3><p>Our phlebotomists are trained to draw blood quickly and gently at home.</p></div></li>
+        <li><span class="ic" data-ic="snow"></span><div><h3>Temperature-controlled transport</h3><p>Samples travel in cool boxes so results stay accurate.</p></div></li>
+        <li><span class="ic" data-ic="flask"></span><div><h3>Tested in our own lab</h3><p>Every sample is processed under strict quality checks.</p></div></li>
+        <li><span class="ic" data-ic="shield"></span><div><h3>Reports checked by a pathologist</h3><p>No report is released until a qualified doctor has reviewed it.</p></div></li>
+      </ul>
+    </div>
+    <div class="kitw"><img src="assets/kit.svg" width="560" height="380" alt="Illustration of a Aurea Labs home collection kit with sample tubes, a thermometer, gloves, a tourniquet and swabs"></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>Five simple steps to better health</h2><p>Quick and simple, with care that comes to your door.</p></div><a class="more" href="home-collection.html">How home collection works</a></div>
+    <ol class="steps5" id="steps"></ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="fem">
+      <div>
+        <h2>Health packages for women</h2>
+        <p>Checks for thyroid, iron, vitamins and bone health, the things women are most often low on.</p>
+        <div class="chips"><a class="chip" href="packages.html#women">Wellness</a><a class="chip" href="packages.html#thyroid">Thyroid</a><a class="chip" href="packages.html#vitamins">Vitamins</a><a class="chip" href="packages.html#blood">Anaemia and iron</a></div>
+      </div>
+      <div id="fem-card"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><h2>Popular single tests</h2><p>Need one or two tests? Add them and book a single home visit.</p></div><a class="more" href="tests.html">See all tests</a></div>
+    <div class="tlist" id="pop"></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap faqg">
+    <div><h2>Frequently asked questions</h2><p style="margin-top:12px;font-size:17px">Can't find your answer? Ask us for a call back.</p><a class="btn" style="margin-top:22px" href="contact.html">Contact us</a></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="padding-top:72px">
+    <div class="cta"><svg class="dec" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c6 8 10 13.6 10 18.6A10 10 0 0 1 10 22.6C10 17.6 14 12 20 4z" fill="#fff"/></svg>
+      <div><h2>Your health, checked at home</h2><p>Book today and we can collect your sample as early as tomorrow morning.</p></div>
+      <a class="btn" href="packages.html">Book a checkup</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+document.querySelectorAll('[data-icn]').forEach(e=>e.innerHTML=ic(e.dataset.icn));
+$('#hs-ic').outerHTML=ic('search');
+$('#hs').addEventListener('submit',e=>{e.preventDefault();try{sessionStorage.setItem('aurea-q',$('#hs-q').value.trim())}catch(_){}location.href='tests.html'});
+const sm=PK.find(p=>p.id==='smart-full-body');
+$('#ofr-sub').textContent=sm.c+' tests incl. HbA1c, thyroid, liver, kidney and iron';
+$('#ofr-p').textContent=inr(sm.p);$('#ofr-m').textContent=inr(sm.m);
+$('#cats').innerHTML=CATS.map(([k,l,i])=>`<a class="cat" href="packages.html#${k}"><span class="ic">${ic(i)}</span>${l}</a>`).join('');
+$('#top').innerHTML=['smart-full-body','advanced-full-body','basic-health','womens-wellness','heart-care','senior-care','diabetes-care'].map(id=>pcard(PK.find(p=>p.id===id))).join('');
+const st=[['Book','calendar','Book online','Pick a test or package, add your details and choose a time slot.'],['Track','track','Know when we arrive','You get a message with your phlebotomist’s name and arrival time.'],['Collect','tube','Sample collection','A trained phlebotomist collects your sample with a sealed, single-use kit.'],['Report','mobile','Checked reports','A pathologist checks every report before it is sent to your phone.'],['Consult','steth','Talk to a doctor','Book a free call to understand your results and plan next steps.']];
+$('#steps').innerHTML=st.map(([t,i,h,p])=>`<li><span class="num">${ic(i)}</span><span class="tagw">${t}</span><h3>${h}</h3><p>${p}</p></li>`).join('');
+$('#fem-card').innerHTML=pcard(PK.find(p=>p.id==='womens-wellness'));
+$('#pop').innerHTML=['cbc','hba1c','thy','vitd','lipid','lft'].map(k=>trow(k)).join('');
+$('#faq').innerHTML=faqs(FAQ);
+
+}
+</script>
+
+</body>
+</html>

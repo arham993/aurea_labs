@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us · Aurea Labs</title>
+<meta name="claude:search" content="The about page of Aurea Labs: what the lab stands for, an example smart report on a phone, the journey of a blood sample from home to report, and quality and accreditation details. Blue and white company page like a diagnostic lab website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.phone{width:min(320px,100%);margin:0 auto;border:10px solid var(--ink);border-radius:42px;background:#fff;padding:18px 16px 22px;box-shadow:0 40px 60px -40px rgba(16,16,16,.5)}
+.notch{width:90px;height:22px;background:var(--ink);border-radius:0 0 14px 14px;margin:-18px auto 14px}
+.ph-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.ph-h b{font:800 16px "Plus Jakarta Sans",sans-serif}
+.ph-h span{font-size:11px;background:var(--off);color:var(--blue);padding:3px 8px;border-radius:99px;font-weight:600}
+.score{background:var(--blue);border-radius:16px;color:#fff;padding:14px;display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.score p{color:#dbe6ff;font-size:12px}
+.score b{font:800 26px "Plus Jakarta Sans",sans-serif}
+.row{padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row div{display:flex;justify-content:space-between;font-size:13px;color:var(--ink);font-weight:500}
+.row div span{color:var(--grey);font-weight:400}
+.rng{height:6px;border-radius:9px;background:linear-gradient(90deg,var(--line) 0 25%,var(--lb) 25% 75%,var(--line) 75%);margin-top:8px;position:relative}
+.rng i{position:absolute;top:-4px;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--blue);transform:translateX(-50%)}
+.row.low .rng i{background:#fff;border-color:var(--blue)}
+.feats{display:grid;gap:20px;margin-top:24px}
+.feat{display:flex;gap:16px}
+.feat h3{margin-bottom:4px}
+.journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.qual{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.q{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.q h3{margin:14px 0 6px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.journey{grid-template-columns:repeat(2,minmax(0,1fr))}.qual{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.journey{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="phead">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a><span>›</span><span>About us</span></div>
+    <div class="ab" style="margin-top:4px">
+      <div><h1>Diagnostics you can trust, made simple</h1>
+      <p>Aurea Labs makes everyday blood tests easy: fair prices, collection at home and reports that people can actually read.</p></div>
+      <img src="assets/aurea-logo.png" width="640" height="476" alt="Aurea Labs logo: the gold standard in diagnostics" style="width:min(360px,80%);height:auto;margin:0 auto">
+    </div>
+  </div>
+</section>
+<section class="sec" style="padding-top:24px">
+  <div class="wrap">
+    <div class="head"><div><h2>What we stand for</h2></div></div>
+    <div class="tiles">
+      <div class="tile"><span class="ic" data-ic="tag"></span><div><h3>Fair, clear prices</h3><p>No hidden charges. The price on the site is the price you pay.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="shield"></span><div><h3>Accuracy first</h3><p>Every report is checked by a pathologist before it reaches you.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="heart"></span><div><h3>Care at home</h3><p>We treat every visit the way we'd want our own family treated.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="chat"></span><div><h3>Help after the report</h3><p>A free doctor call so you know what your results mean.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap ab">
+    <div class="phone" role="img" aria-label="Example of a Aurea Labs smart report on a phone">
+      <div class="notch"></div>
+      <div class="ph-h"><b>Your health report</b><span>Ready</span></div>
+      <div class="score"><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="22" fill="none" stroke="#3f7cf7" stroke-width="7"/><circle cx="27" cy="27" r="22" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="117 139" stroke-linecap="round" transform="rotate(-90 27 27)"/></svg><div><p>Results in range</p><b>76 of 87</b></div></div>
+      <div class="row"><div>HbA1c<span>5.4 %</span></div><div class="rng"><i style="left:44%"></i></div></div>
+      <div class="row"><div>Thyroid (TSH)<span>2.1 µIU/mL</span></div><div class="rng"><i style="left:50%"></i></div></div>
+      <div class="row low"><div>Vitamin D<span>18 ng/mL · low</span></div><div class="rng"><i style="left:14%"></i></div></div>
+      <div class="row"><div>Haemoglobin<span>13.8 g/dL</span></div><div class="rng"><i style="left:56%"></i></div></div>
+      <div class="row"><div>LDL cholesterol<span>96 mg/dL</span></div><div class="rng"><i style="left:38%"></i></div></div>
+    </div>
+    <div>
+      <h2>Reports that make sense</h2>
+      <p style="margin-top:12px;font-size:17px">No pages of codes. Our smart report shows each result against its normal range and points out what needs attention first.</p>
+      <div class="feats">
+        <div class="feat"><span class="ic" data-ic="activity"></span><div><h3>Every result against its range</h3><p>See at a glance what is normal, what is borderline and what to discuss.</p></div></div>
+        <div class="feat"><span class="ic" data-ic="steth"></span><div><h3>Free call with a doctor</h3><p>Book a call to go through your results and what to do next.</p></div></div>
+        <div class="feat"><span class="ic" data-ic="report"></span><div><h3>Track results over time</h3><p>Compare this year's report with last year's to see your progress.</p></div></div>
+      </div>
+      <p class="fine" style="margin-top:20px">Values shown are an example, not real patient data.</p>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><div><h2>Your sample's journey</h2><p>What happens between your arm and your report.</p></div></div>
+    <div class="journey" id="jr"></div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>Quality and accreditation</h2><p>The standards our lab works to.</p></div></div>
+    <div class="qual">
+      <div class="q"><span class="ic" data-ic="shield"></span><h3>Lab accreditation</h3><p>Accreditation details for the Aurea Labs lab.</p><p style="margin-top:12px"><span class="blank">NABL or ISO details to be added</span></p></div>
+      <div class="q"><span class="ic" data-ic="steth"></span><h3>Our pathologists</h3><p>The doctors who review and sign every report.</p><p style="margin-top:12px"><span class="blank">Names and qualifications to be added</span></p></div>
+      <div class="q"><span class="ic" data-ic="pin"></span><h3>Our lab</h3><p>Where your samples are processed.</p><p style="margin-top:12px"><span class="blank">Lab address to be added</span></p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap" style="padding-top:72px">
+    <div class="cta"><svg class="dec" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c6 8 10 13.6 10 18.6A10 10 0 0 1 10 22.6C10 17.6 14 12 20 4z" fill="#fff"/></svg>
+      <div><h2>Ready for your checkup?</h2><p>Pick a package and a time, and we'll come to you.</p></div>
+      <a class="btn" href="packages.html">Browse packages</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+$('#jr').innerHTML=[['tube','Collected and labelled','Barcode labels are put on each tube at your home.'],['snow','Kept cool','Samples travel at 2 to 8 °C in sealed boxes.'],['flask','Tested','Our lab runs your tests with daily quality controls.'],['shield','Checked and sent','A pathologist reviews results before the report is sent.']].map(([i,h,p])=>`<div class="tile" style="flex-direction:column"><span class="num">${ic(i)}</span><div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+
+}
+</script>
+
+</body>
+</html>

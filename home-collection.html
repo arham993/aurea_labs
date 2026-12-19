@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home sample collection · Aurea Labs</title>
+<meta name="claude:search" content="A page explaining home blood sample collection at Aurea Labs: the five steps from booking to report, what happens at the door, collection time slots, how to prepare and the areas covered. Blue and white layout with an illustration of the collection kit, like a lab service explainer page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<style>
+.hc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.kitw{background:var(--off);border-radius:24px;padding:18px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:0 0 28px;position:relative}
+.tl li::after{content:"";position:absolute;left:23px;top:52px;bottom:4px;width:2px;background:var(--line)}
+.tl li:last-child::after{display:none}
+.tl h3{margin:4px 0 6px}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.chk li{display:flex;gap:12px;align-items:flex-start;color:var(--ink)}
+.chk li span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--off);color:var(--blue);display:grid;place-items:center}
+.chk li span svg{width:16px;height:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.slotg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.slotg div{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-weight:600;background:#fff}
+.slotg small{display:block;font-weight:400;color:var(--grey);font-size:12px}
+@media(max-width:860px){.hc,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.slotg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="phead">
+  <div class="wrap hc">
+    <div>
+      <div class="crumb"><a href="index.html">Home</a><span>›</span><span>Home collection</span></div>
+      <h1>Blood tests at home, done properly</h1>
+      <p>A trained phlebotomist comes to your door with a sealed kit, collects your sample in a few minutes and gets it to our lab in a temperature-controlled box.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn" href="packages.html">Book home collection</a><a class="btn ghost" href="contact.html">Ask a question</a></div>
+    </div>
+    <div class="kitw"><img src="assets/kit.svg" width="560" height="380" alt="Illustration of a Aurea Labs home collection kit with sample tubes, a thermometer, gloves, a tourniquet and swabs"></div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div>
+      <h2 style="margin-bottom:28px">How it works</h2>
+      <ol class="tl" id="tl"></ol>
+    </div>
+    <div>
+      <div class="box">
+        <h3 style="font-size:20px">What to expect at your door</h3>
+        <ul class="chk" style="margin-top:16px" id="chk"></ul>
+      </div>
+      <div class="box" style="margin-top:18px">
+        <h3 style="font-size:20px">Collection slots</h3>
+        <p style="margin-top:6px">Pick the time that suits you when you book.</p>
+        <div class="slotg"><div>6–8 am<small>Best for fasting</small></div><div>8–10 am<small>Morning</small></div><div>10 am–12 pm<small>Late morning</small></div><div>12–3 pm<small>Afternoon</small></div><div>3–6 pm<small>Evening</small></div><div>6–8 pm<small>After work</small></div></div>
+        <p class="fine" style="margin-top:12px">Slot times are sample values until Aurea Labs confirms them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>Before your collection</h2><p>Small things that make your results more accurate.</p></div></div>
+    <div class="tiles">
+      <div class="tile"><span class="ic" data-ic="clock"></span><div><h3>Fast if needed</h3><p>For sugar and cholesterol tests, don't eat for 10 to 12 hours.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="drop"></span><div><h3>Drink water</h3><p>Plain water keeps you hydrated and makes the draw easier.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="vitamin"></span><div><h3>Keep your medicines</h3><p>Take your usual medicines unless your doctor says otherwise.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="user"></span><div><h3>Wear loose sleeves</h3><p>A short or loose sleeve makes it quick to reach your arm.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div>
+      <h2>Where we collect</h2>
+      <p style="margin-top:10px;font-size:17px">We collect samples across these areas. Not sure if we reach you? Ask us.</p>
+      <div class="chips" style="margin-top:18px;flex-wrap:wrap"><span class="chip">Delhi</span><span class="chip">Noida</span><span class="chip">Greater Noida</span><span class="chip">Gurugram</span><span class="chip">Ghaziabad</span><span class="chip">Faridabad</span></div>
+      <span class="blank">Service areas to be confirmed by Aurea Labs</span>
+    </div>
+    <div><h2 style="margin-bottom:8px">Questions about home collection</h2><div id="faq"></div></div>
+  </div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+const st=[['calendar','Book a slot','Choose a package or tests, add your address and pick a time. You can book online or on a call.'],['track','We confirm your visit','You get a message with your phlebotomist’s name and expected arrival time.'],['tube','Sample collected at home','The phlebotomist opens a sealed, single-use kit in front of you and labels each tube with a barcode.'],['snow','Safe trip to the lab','Samples travel in temperature-controlled boxes so they stay accurate.'],['mobile','Report on your phone','Once a pathologist checks your results, the report comes on WhatsApp and email, with a free doctor call.']];
+$('#tl').innerHTML=st.map(([i,h,p])=>`<li><span class="num">${ic(i)}</span><div><h3>${h}</h3><p>${p}</p></div></li>`).join('');
+$('#chk').innerHTML=['A uniformed, trained phlebotomist','Sealed needles and tubes, opened in front of you','Fresh gloves and an alcohol swab for every visit','Barcode labels so your sample is never mixed up','Done in about 10 minutes'].map(t=>`<li><span>${ic('check')}</span>${t}</li>`).join('');
+$('#faq').innerHTML=faqs([FAQ[1],FAQ[0],FAQ[3],FAQ[4]]);
+
+}
+</script>
+
+</body>
+</html>

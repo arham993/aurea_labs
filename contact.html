@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Aurea Labs</title>
+<meta name="claude:search" content="The contact page of Aurea Labs with a call back request form, phone, email, address and opening hours, and common questions about tests and home collection. Blue and white form layout like a diagnostic lab contact page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;align-items:start}
+.info{display:grid;gap:14px}
+.info .line{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.info h3{font-size:16px;margin-bottom:4px}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="phead">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a><span>›</span><span>Contact</span></div>
+    <h1>Talk to our health advisor</h1>
+    <p>Leave your number and we'll call you back to help you choose tests, book a visit or understand a report.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:16px">
+  <div class="wrap ct">
+    <form class="box" id="cf" novalidate style="display:grid;gap:14px">
+      <h2 style="font-size:24px">Request a call back</h2>
+      <div class="f2"><div><label for="c-name">Your name</label><input id="c-name" autocomplete="name" placeholder="Full name"></div>
+      <div><label for="c-phone">Mobile number</label><div class="ph"><span>+91</span><input id="c-phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10 digit number"></div></div></div>
+      <div class="f2"><div><label for="c-email">Email (optional)</label><input id="c-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div><label for="c-topic">I need help with</label><select id="c-topic"><option>Choosing a test or package</option><option>Booking home collection</option><option>My report</option><option>Changing a booking</option><option>Something else</option></select></div></div>
+      <div><label for="c-msg">Message (optional)</label><textarea id="c-msg" placeholder="Tell us a little about what you need"></textarea></div>
+      <p class="ok" id="c-ok" role="status"></p>
+      <button class="btn" type="submit">Request a call back</button>
+      <p class="fine">This form is a preview and isn't connected to Aurea Labs' system yet.</p>
+    </form>
+    <div class="info">
+      <div class="line"><span class="ic" data-ic="phone"></span><div><h3>Call us</h3><p><span class="blank">Phone number to be added</span></p></div></div>
+      <div class="line"><span class="ic" data-ic="mail"></span><div><h3>Email</h3><p><span class="blank">Email address to be added</span></p></div></div>
+      <div class="line"><span class="ic" data-ic="pin"></span><div><h3>Lab address</h3><p><span class="blank">Address to be added</span></p></div></div>
+      <div class="line"><span class="ic" data-ic="clock"></span><div><h3>Hours</h3><p><span class="blank">Opening hours to be added</span></p></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap" style="max-width:900px"><h2 style="margin-bottom:12px">Frequently asked questions</h2><div id="faq"></div></div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+$('#faq').innerHTML=faqs(FAQ);
+$('#cf').addEventListener('submit',e=>{e.preventDefault();const ok=$('#c-ok');
+ if(!$('#c-name').value.trim()||!/^\d{10}$/.test($('#c-phone').value.trim())){ok.textContent='Please add your name and a 10 digit mobile number.';ok.classList.add('show');return}
+ ok.textContent='Thanks. On the live site our advisor would call you back. This preview doesn’t send messages yet.';ok.classList.add('show');e.target.reset()});
+
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

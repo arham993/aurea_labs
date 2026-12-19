@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Package details · Aurea Labs</title>
+<meta name="claude:search" content="A package detail page at Aurea Labs showing one health checkup: price and discount, number of tests, report time, fasting needs, a tabbed list of every included test and parameter, preparation tips, FAQs and related packages. Blue and white product page like an online lab test booking site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/aurea-mark.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+
+<style>
+.pd{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start;padding:20px 0 0}
+.sum{background:var(--off);border-left:4px solid var(--blue);border-radius:12px;padding:16px 18px;margin-top:16px;color:var(--ink)}
+.sum p{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.fact{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px}
+.fact .ic{width:42px;height:42px;border-radius:12px}
+.fact small{display:block;font-size:12px;color:var(--grey)}
+.fact b{display:block;font-size:15px}
+.buy{position:sticky;top:150px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 30px 60px -44px rgba(8,70,199,.5);display:grid;gap:14px}
+.buy .pp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.buy .pp strong{font:800 34px "Plus Jakarta Sans",sans-serif}
+.buy .pp em{font-style:normal;background:var(--blue);color:#fff;font-size:13px;font-weight:600;padding:3px 8px;border-radius:8px}
+.save{background:var(--off);border-radius:12px;padding:10px 14px;font-size:14px;color:var(--ink)}
+.line{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px;color:var(--ink)}
+.line .ic{width:40px;height:40px;border-radius:12px}
+.inc{display:grid;grid-template-columns:300px minmax(0,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:18px}
+.tabs{background:var(--off);border-right:1px solid var(--line);display:flex;flex-direction:column;max-height:560px;overflow:auto}
+.tabs button{text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;padding:14px 16px;font:500 15px Inter,sans-serif;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:10px;min-height:48px}
+.tabs button span{color:var(--grey);font-size:13px}
+.tabs button[aria-selected=true]{background:#fff;color:var(--blue);box-shadow:inset 3px 0 0 var(--blue)}
+.pane{padding:22px}
+.pane .badge{margin:12px 0}
+.pane ul{columns:2;margin:0;padding-left:18px;font-size:14px;color:var(--grey);line-height:1.9}
+.prep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:1080px){.pd{grid-template-columns:minmax(0,1fr)}.buy{position:static}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.inc{grid-template-columns:minmax(0,1fr)}.tabs{flex-direction:row;overflow-x:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line)}.tabs button{flex:none;border-bottom:0;border-right:1px solid var(--line)}.tabs button[aria-selected=true]{box-shadow:inset 0 -3px 0 var(--blue)}.pane ul{columns:1}.prep{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a><span>›</span><a href="packages.html">Health packages</a><span>›</span><span id="cr"></span></div>
+  <div class="pd">
+    <div>
+      <span class="badge" id="tg"></span>
+      <h1 id="nm" style="margin-top:12px;font-size:clamp(28px,3.6vw,40px)"></h1>
+      <div class="sum"><p id="sm"></p></div>
+      <div class="facts" id="facts"></div>
+    </div>
+    <aside class="buy" aria-label="Price and booking">
+      <div class="pp"><strong id="pp"></strong><s id="pm"></s><em id="po"></em></div>
+      <div class="save" id="sv"></div>
+      <div id="addw"></div>
+      <a class="btn ghost" id="booknow" href="cart.html">Book now</a>
+      <div class="line"><span class="ic" data-ic="home"></span>Free home sample collection available</div>
+      <div class="line"><span class="ic" data-ic="shield"></span><div>Lab accreditation<br><span class="blank">Certificate details to be added</span></div></div>
+    </aside>
+  </div>
+</div>
+<section class="sec" style="padding-top:48px">
+  <div class="wrap">
+    <h2 id="inch"></h2>
+    <div class="inc"><div class="tabs" role="tablist" id="tabs" aria-label="Included tests"></div><div class="pane" role="tabpanel" id="pane"></div></div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <div class="head"><div><h2>How to prepare</h2><p>A few simple steps for accurate results.</p></div></div>
+    <div class="prep">
+      <div class="tile"><span class="ic" data-ic="clock"></span><div><h3>Fasting</h3><p id="fastp"></p></div></div>
+      <div class="tile"><span class="ic" data-ic="drop"></span><div><h3>Drink water</h3><p>Plain water is fine and makes the blood draw easier.</p></div></div>
+      <div class="tile"><span class="ic" data-ic="vitamin"></span><div><h3>Medicines</h3><p>Keep taking your usual medicines unless your doctor says otherwise. Tell the phlebotomist what you take.</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap" style="max-width:900px">
+    <h2 style="margin-bottom:12px">Frequently asked questions</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+<section class="sec alt" data-rail>
+  <div class="wrap">
+    <div class="head"><div><h2>You may also like</h2></div><div class="rnav"><button type="button" data-dir="-1" aria-label="Previous packages" data-icn="left"></button><button type="button" data-dir="1" aria-label="Next packages" data-icn="right"></button></div></div>
+    <div class="rail" id="rel" tabindex="0" aria-label="Related packages"></div>
+    <p class="fine" style="margin-top:12px">Prices, test counts and report times are sample values until Aurea Labs confirms them.</p>
+  </div>
+</section>
+
+</main>
+<div id="ftr"></div>
+<script src="assets/app.js"></script>
+<script>
+{
+const {ic,G,PK,CATS,FAQ,inr,off,esc,$,pcard,trow,addBtn,faqs}=H;
+H.boot();
+
+document.querySelectorAll('[data-ic]').forEach(e=>e.innerHTML=ic(e.dataset.ic));
+document.querySelectorAll('[data-icn]').forEach(e=>e.innerHTML=ic(e.dataset.icn));
+let sel=0;
+const draw=()=>{
+ const x=PK.find(p=>p.id===location.hash.slice(1))||PK[0];
+ document.title=x.n+' · Aurea Labs';
+ $('#cr').textContent=x.n;$('#nm').textContent=x.n;$('#tg').textContent=x.t;
+ const fast=x.g.some(k=>G[k].fast.includes('hours'));
+ $('#sm').innerHTML=`<b>Book the ${esc(x.n)} for ${inr(x.p)}</b>, covering ${x.c} tests across ${x.g.length} health checks. Includes free home sample collection, and your digital report is ready about ${x.hrs} hours after collection.`;
+ const F=[['flask','Includes',x.c+' tests'],['report','Reports in',x.hrs+' hours'],['user','Recommended for',x.sex],['tube','Sample type',x.samp],['clock','Fasting',fast?'10–12 hours':'Not needed'],['calendar','Age',x.age]];
+ $('#facts').innerHTML=F.map(([i,s,b])=>`<div class="fact"><span class="ic">${ic(i)}</span><div><small>${s}</small><b>${esc(b)}</b></div></div>`).join('');
+ $('#pp').textContent=inr(x.p);$('#pm').textContent=inr(x.m);$('#po').textContent=off(x)+'% off';
+ $('#sv').innerHTML=`You save <b>${inr(x.m-x.p)}</b> on this package`;
+ $('#addw').innerHTML=addBtn('p:'+x.id).replace('btn sm','btn').replace('data-add','data-long="1" data-add').replace('>Added<','>Added to cart<');
+ $('#booknow').onclick=()=>H.add('p:'+x.id);
+ $('#inch').textContent=`Includes ${x.c} tests`;
+ sel=0;tabs(x);
+ $('#fastp').textContent=fast?"Don't eat for 10 to 12 hours before your sample. An early morning slot makes this easy.":'No fasting is needed for this package.';
+ const fq=[['What is the '+x.n+'?',`It is a health checkup of ${x.c} tests covering ${x.g.map(k=>G[k].n.replace(/ \(.*\)/,'')).join(', ')}. Your sample is collected at home and the report is shared online.`],
+  ['How do I prepare for this checkup?',fast?'Fast for 10 to 12 hours before collection. You can drink plain water.':'No special preparation is needed. You can eat and drink as usual.'],
+  ['How long does it take to get the report?',`Your report is usually ready about ${x.hrs} hours after collection. We send it on WhatsApp and email.`],
+  ['Can I book home collection for this package?','Yes. Home collection is free with this package. Pick a slot when you book.'],
+  ['Who should take this checkup?',`It is suited to ${x.sex.toLowerCase()} ${x.age.toLowerCase()}. Your doctor can tell you how often to repeat it.`]];
+ $('#faq').innerHTML=faqs(fq);
+ const rel=PK.filter(p=>p.id!==x.id&&p.cat.some(c=>x.cat.includes(c))).concat(PK.filter(p=>p.id!==x.id&&!p.cat.some(c=>x.cat.includes(c)))).slice(0,6);
+ $('#rel').innerHTML=rel.map(pcard).join('');
+ scrollTo(0,0);
+};
+const tabs=x=>{
+ $('#tabs').innerHTML=x.g.map((k,i)=>`<button role="tab" id="tab-${i}" aria-selected="${i===sel}" aria-controls="pane" tabindex="${i===sel?0:-1}" data-t="${i}">${esc(G[k].n)}<span>${G[k].ps.length}</span></button>`).join('');
+ const g=G[x.g[sel]];
+ $('#pane').setAttribute('aria-labelledby','tab-'+sel);
+ $('#pane').innerHTML=`<h3>${esc(g.n)}</h3><p style="margin-top:8px">${esc(g.d)} ${esc(g.fast)==='No fasting'?'This test doesn’t need fasting.':''}</p><span class="badge">${g.ps.length} parameter${g.ps.length>1?'s':''} included</span><ul>${g.ps.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`;
+};
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;sel=+b.dataset.t;const x=PK.find(p=>p.id===location.hash.slice(1))||PK[0];tabs(x);$('#tab-'+sel).focus()});
+$('#tabs').addEventListener('keydown',e=>{const n=$('#tabs').children.length;if(!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key))return;e.preventDefault();sel=(sel+(e.key==='ArrowDown'||e.key==='ArrowRight'?1:-1)+n)%n;const x=PK.find(p=>p.id===location.hash.slice(1))||PK[0];tabs(x);$('#tab-'+sel).focus()});
+draw();addEventListener('hashchange',draw);
+
+}
+</script>
+
+</body>
+</html>
